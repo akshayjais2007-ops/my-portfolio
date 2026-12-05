@@ -9,9 +9,9 @@ const SERVICES = [
   },
   {
     number: '02',
-    name: 'Rendering',
+    name: 'AI & Web Development',
     description:
-      'High-quality, photorealistic renders that showcase designs with custom lighting, textures, and materials to bring concepts to life.',
+      'Building fast, interactive web applications and AI-powered tools\u2014from full-stack prototypes to custom chatbots\u2014designed to solve real-world problems.',
   },
   {
     number: '03',
@@ -30,6 +30,12 @@ const SERVICES = [
     name: 'Web Design',
     description:
       'Designing clean, modern, and conversion-focused websites with attention to layout, typography, and user experience.',
+  },
+  {
+    number: '06',
+    name: 'Rapid MVP & Prototyping',
+    description:
+      'Taking startup ideas from concept to live, working web products with modern UI, smooth interactions, and scalable architecture.',
   },
 ];
 

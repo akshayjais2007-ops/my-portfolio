@@ -8,7 +8,7 @@ interface AboutSectionProps {
 }
 
 const ABOUT_TEXT =
-  "With more than five years of experience in design, i focus on branding, web design, and user experience, i truly enjoy working with businesses that aim to stand out and present their best image. Let's build something incredible together!";
+  'I\u2019m Akshay Jaiswal, a Computer Science & AI student and builder who loves turning ambitious ideas into real, interactive products. I focus on web development, AI-powered applications, and clean design\u2014blending code and creativity to build digital experiences that stand out. Let\u2019s build something incredible together!';
 
 const CORNER_IMAGES = {
   moon: 'https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/moon_icon.11395d36.png',
